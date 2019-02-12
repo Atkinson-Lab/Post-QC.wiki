@@ -1,0 +1,1 @@
+![](https://github.com/eatkinson/Post-QC/blob/master/PGC_LAI_pipeline1.png)
